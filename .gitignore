@@ -1,0 +1,16 @@
+# Worktrees & local tooling
+.worktrees/
+.superpowers/
+.DS_Store
+
+# Secrets
+firmware/secrets.h
+
+# Vendored FastLED tree (use system/Arduino library instead)
+FastLED-master/
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+/tmp/
