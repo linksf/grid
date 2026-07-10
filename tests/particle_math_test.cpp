@@ -1,7 +1,7 @@
 #include <cassert>
 #include <cmath>
 #include <cstdio>
-#include "../firmware/particle_math.h"
+#include "../firmware/particle_life/particle_math.h"
 
 static void test_xy_even_row() {
   // y=0 even: left to right
